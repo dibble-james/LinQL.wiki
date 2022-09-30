@@ -1,4 +1,4 @@
-- [Componenents](Components)
-- [Writing Queries](WritingQueries)
-- [Consuming Interfaces](ConsumingInterfaces.md)
-- [Advanced Configuration](AdvancedConfiguration.md)
+- [Componenents](../Components)
+- [Writing Queries](../Writing-Queries)
+- [Consuming Interfaces](../Consuming-Interfaces)
+- [Advanced Configuration](../Advanced-Configuration)
