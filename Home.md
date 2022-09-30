@@ -1,6 +1,4 @@
-# Documentation
-
-- [Componenents](Components.md)
-- [Writing Queries](WritingQueries.md)
+- [Componenents](Components)
+- [Writing Queries](WritingQueries)
 - [Consuming Interfaces](ConsumingInterfaces.md)
 - [Advanced Configuration](AdvancedConfiguration.md)
