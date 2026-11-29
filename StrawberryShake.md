@@ -171,21 +171,23 @@ with `@key`, the generator emits a cache hook for each `[LinQLQuery]` declaratio
 and attaches it to the query. The annotation is written in the schema's
 `.extensions.graphql` companion, the same way `@customScalar` is:
 
-````graphql
+```graphql
 # A global pattern: every type that declares an `id` field is an entity.
 extend schema @key(fields: "id")
 
 # Or one type at a time, which overrides the global pattern for that type.
 extend type Film @key(fields: "id")
-``` A response is then written to the client's entity
-store alongside the operation cache, and Strawberry Shake's operation store
-rebuilds the result from entities when one of them changes:
+```
+
+A response is then written to the client's entity store alongside the
+operation cache, and Strawberry Shake's operation store rebuilds the result
+from entities when one of them changes:
 
 ```csharp
 // Both watch the same entity, so the mutation refreshes the query's watch.
 var watching = client.Watch(QueriesFilm.FilmById("1"));
 await client.SendAsync(MutationsSetTitle.SetTitleById("1", "Renamed"));
-````
+```
 
 What that means in practice:
 
